@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.next/
+.vercel/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# local REA output and captures
+.rea/
+captures/
