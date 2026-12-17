@@ -43,8 +43,13 @@ Netlify as a static site. No build step and no server needed.
 - Light and dark themes; works on phones and tablets.
 
 Default teams are the CPL Season 2 franchises (Magadha Lions, Chalukya
-Challengers, Maurya Strikers, Rashtrakuta Warriors). Player names are
-placeholders: import your real list as CSV on the Players page.
+Challengers, Maurya Strikers, Rashtrakuta Warriors). The default pool is the 24
+Season 2 players found in a public Chanakya University project (only 2 of the 4
+squads were listed), with purse 5,000 and squads of 5 to 7 to fit that pool.
+Add the rest on the Players page or import a CSV.
+
+If you opened the app before this pool was added, your browser still holds the
+old data: use **Setup → Factory reset** to load the new defaults.
 
 ## Tooling: REA
 
